@@ -1,4 +1,4 @@
-*************** INTRODUCTION ***************
+*************************** INTRODUCTION ***************************
 
 This is a simple console-based game written completely in 
 Assembly laguage x8086. It primarily focuses on manual data
