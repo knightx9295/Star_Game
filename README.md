@@ -1,4 +1,4 @@
-*************************** INTRODUCTION ***************************
+************************************* INTRODUCTION *************************************
 
 This is a simple console-based game written completely in 
 Assembly laguage x8086. It primarily focuses on manual data
@@ -7,7 +7,7 @@ sterik move across the screen. The goal is to reach the coordinate
 (0,0) marked as red and to dodge the obstacles marked
 green.
 
-***************** DETAILS ******************
+*************************************** DETAILS ***************************************
 
 Game logic inludes manual register handling as pointers
 to access arrays using bp (base pointer), bx (base register),
@@ -23,7 +23,7 @@ for the checking of last pressed key. Also console
 msg printing is done through string instructions manually
 and extra segment pointing to 0xb800 address.
 
-************ RUNNING INSTRUCTIONS *************
+********************************* RUNNING INSTRUCTIONS *********************************
 
 1. Download dosbox emulator along with nasm.exe, afd.exe
 and cwsdpmi.exe
@@ -41,7 +41,7 @@ game.com
 6. To see the register values or debugging the game:
 afd game.com
 
-************* HELPING MATERIAL ***************
+********************************* HELPING MATERIAL ************************************
 
 Visit the link given below.
 https://drive.google.com/drive/folders/19OKuQ2a7Gv5jlCRHAAnDmeyflhZOdK7m?usp=drive_link
